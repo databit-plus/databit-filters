@@ -10,9 +10,6 @@
     "@databit/filters": "0.0.1"
   },
   "sideEffects": false,
-  "bundleDependencies": [
-    "@databit/filters"
-  ],
   "module": "fesm2022/databit-filters-angular.mjs",
   "typings": "index.d.ts",
   "exports": {
