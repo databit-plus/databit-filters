@@ -1,0 +1,19 @@
+{
+  "name": "@databit/filters-react",
+  "version": "0.0.1",
+  "type": "module",
+  "dependencies": {
+    "@databit/filters": "0.0.1"
+  },
+  "peerDependencies": {
+    "react": "19.2.0"
+  },
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js",
+      "default": "./index.js"
+    },
+    "./index.css": "./index.css"
+  }
+}

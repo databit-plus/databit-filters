@@ -1,0 +1,17 @@
+{
+  "name": "@databit/filters-svelte",
+  "version": "0.0.1",
+  "type": "module",
+  "dependencies": {
+    "@databit/filters": "0.0.1"
+  },
+  "peerDependencies": {
+    "svelte": "^5.43.8"
+  },
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "svelte": "./index.js"
+    }
+  }
+}

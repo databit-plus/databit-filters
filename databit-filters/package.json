@@ -1,0 +1,16 @@
+{
+  "name": "@databit/filters",
+  "version": "0.0.1",
+  "type": "module",
+  "dependencies": {
+    "solid-js": "^1.9.10"
+  },
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js",
+      "default": "./index.js"
+    },
+    "./index.css": "./index.css"
+  }
+}
