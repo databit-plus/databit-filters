@@ -1,9 +1,9 @@
 {
   "name": "@databit/filters-svelte",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "type": "module",
   "dependencies": {
-    "@databit/filters": "0.0.1"
+    "@databit/filters": "0.0.2"
   },
   "peerDependencies": {
     "svelte": "^5.43.8"
@@ -13,5 +13,10 @@
       "types": "./index.d.ts",
       "svelte": "./index.js"
     }
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/databit-plus/databit-filters.git"
+  },
+  "license": "Databit Community License"
 }

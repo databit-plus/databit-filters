@@ -1,9 +1,9 @@
 {
   "name": "@databit/filters-react",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "type": "module",
   "dependencies": {
-    "@databit/filters": "0.0.1"
+    "@databit/filters": "0.0.2"
   },
   "peerDependencies": {
     "react": "19.2.0"
@@ -15,5 +15,10 @@
       "default": "./index.js"
     },
     "./index.css": "./index.css"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/databit-plus/databit-filters.git"
+  },
+  "license": "Databit Community License"
 }

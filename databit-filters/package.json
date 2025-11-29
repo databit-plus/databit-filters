@@ -1,6 +1,6 @@
 {
   "name": "@databit/filters",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "type": "module",
   "dependencies": {
     "solid-js": "^1.9.10"
@@ -12,5 +12,10 @@
       "default": "./index.js"
     },
     "./index.css": "./index.css"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/databit-plus/databit-filters.git"
+  },
+  "license": "Databit Community License"
 }

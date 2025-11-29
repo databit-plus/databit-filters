@@ -2,7 +2,9 @@
 
 A powerful, framework-agnostic input filter component with syntax highlighting, code completion, and type validation. Build complex filter expressions with an intuitive syntax.
 
-![Databit Filters](filters.gif)
+npm: [@databit/filters](https://www.npmjs.com/package/@databit/filters)
+
+![Databit Filters](https://github.com/databit-plus/databit-filters/raw/master/filters.gif)
 
 ## Features
 
@@ -28,11 +30,11 @@ pnpm install @databit/filters
 
 For better integration with your favorite framework, use one of the framework-specific packages:
 
-- **React**: [@databit/filters-react](/databitfilters-react)
-- **Vue**: [@databit/filters-vue](/databit-filters-vue)
-- **Solid**: [@databit/filters-solid](/databit-filters-solid)
-- **Svelte**: [@databit/filters-svelte](/databit-filters-svelte)
-- **Angular**: [@databit/filters-angular](/databit-filters-angular)
+- **React**: [@databit/filters-react](https://www.npmjs.com/package/@databit/filters-react)
+- **Vue**: [@databit/filters-vue](https://www.npmjs.com/package/@databit/filters-vue)
+- **Solid**: [@databit/filters-solid](https://www.npmjs.com/package/@databit/filters-solid)
+- **Svelte**: [@databit/filters-svelte](https://www.npmjs.com/package/@databit/filters-svelte)
+- **Angular**: [@databit/filters-angular](https://www.npmjs.com/package/@databit/filters-angular)
 
 ## Syntax
 

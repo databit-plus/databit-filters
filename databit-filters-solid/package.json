@@ -1,9 +1,9 @@
 {
   "name": "@databit/filters-solid",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "type": "module",
   "dependencies": {
-    "@databit/filters": "0.0.1"
+    "@databit/filters": "0.0.2"
   },
   "exports": {
     ".": {
@@ -12,5 +12,6 @@
       "default": "./index.js"
     },
     "./index.css": "./index.css"
-  }
+  },
+  "license": "Databit Community License"
 }
