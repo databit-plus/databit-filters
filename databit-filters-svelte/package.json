@@ -1,9 +1,9 @@
 {
   "name": "@databit/filters-svelte",
-  "version": "0.0.2",
+  "version": "0.0.3",
   "type": "module",
   "dependencies": {
-    "@databit/filters": "0.0.2"
+    "@databit/filters": "0.0.3"
   },
   "peerDependencies": {
     "svelte": "^5.43.8"

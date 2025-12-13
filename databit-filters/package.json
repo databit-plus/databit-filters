@@ -1,6 +1,6 @@
 {
   "name": "@databit/filters",
-  "version": "0.0.2",
+  "version": "0.0.3",
   "type": "module",
   "dependencies": {
     "solid-js": "^1.9.10"

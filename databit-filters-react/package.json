@@ -1,9 +1,9 @@
 {
   "name": "@databit/filters-react",
-  "version": "0.0.2",
+  "version": "0.0.3",
   "type": "module",
   "dependencies": {
-    "@databit/filters": "0.0.2"
+    "@databit/filters": "0.0.3"
   },
   "peerDependencies": {
     "react": "19.2.0"

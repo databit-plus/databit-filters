@@ -1564,4 +1564,12 @@ function string() {
 function boolean() {
 	return { kind: ValueTypeKind.Boolean };
 }
-export { Filters as DatabitFilters, ValueTypeKind, boolean, canBeBoolean, canBeFloat, canBeInteger, canBeString, createDatabitFilters as createFilters, float, getValueTypeKinds, integer, string, stringifyValueType };
+var FiltersOutputVisitor = class {
+	visitNode(e, l) {
+		switch (e.type) {
+			case "condition": return this.visitConditionNode(e, l);
+			case "logic": return this.visitLogicNode(e, l);
+		}
+	}
+};
+export { Filters as DatabitFilters, FiltersOutputVisitor, ValueTypeKind, boolean, canBeBoolean, canBeFloat, canBeInteger, canBeString, createDatabitFilters as createFilters, float, getValueTypeKinds, integer, string, stringifyValueType };

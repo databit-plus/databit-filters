@@ -53,6 +53,12 @@ export declare interface FiltersOutputLogic extends FiltersOutputBase {
 
 export declare type FiltersOutputType = 'logic' | 'condition';
 
+export declare abstract class FiltersOutputVisitor<Ctx = unknown, Result = void> {
+    abstract visitLogicNode(node: FiltersOutputLogic, ctx: Ctx): Result;
+    abstract visitConditionNode(node: FiltersOutputCondition, ctx: Ctx): Result;
+    visitNode(node: FiltersOutput, ctx: Ctx): Result;
+}
+
 export declare interface FiltersProps {
     value?: string;
     placeholder?: string;
